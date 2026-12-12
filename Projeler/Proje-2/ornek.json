@@ -1,0 +1,32 @@
+[
+    {
+        "id": 1,
+        "ad": "Sefiller",
+        "yazar": "victor hugo",
+        "durum": "Ödünç Alındı"
+    },
+    {
+        "id": 2,
+        "ad": "Dönüşüm",
+        "yazar": "franz kafka",
+        "durum": "Ödünç Alındı"
+    },
+    {
+        "id": 3,
+        "ad": "Kürk Mantolu Madonna",
+        "yazar": "Sabahattin Ali",
+        "durum": "Ödünç Alındı"
+    },
+    {
+        "id": 4,
+        "ad": "Simyacı",
+        "yazar": "Paulo Coelho",
+        "durum": "Mevcut"
+    },
+    {
+        "id": 5,
+        "ad": "Beyaz diş",
+        "yazar": "Jack London",
+        "durum": "Mevcut"
+    }
+]

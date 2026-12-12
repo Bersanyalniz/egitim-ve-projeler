@@ -1,0 +1,2 @@
+Sifreleme suresi: 9.012222290039062e-05
+Cozme suresi: 9.655952453613281e-05

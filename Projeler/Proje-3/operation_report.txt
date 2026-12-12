@@ -1,0 +1,12 @@
+Dosya: ornek_metin.txt
+Toplam kelime: 42
+En çok geçen kelime: film (3)
+Cümle Sayısı: 4
+Ortalama kelime uzunluğu: 5.48
+Analiz süresi: 0.00014352798461914062
+Aranan kelime: Özellikle
+Yeni kelime: Ayrıca
+Bulunan sayi: 1
+Arama süresi: 2.7418136596679688e-05
+Değiştirilen sayi: 1
+Değiştirme süresi: 1.2159347534179688e-05
